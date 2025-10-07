@@ -2,7 +2,7 @@
 ## Ingredients
 ## Instructions
 * avocado
-* lemon
+* limen
 * salt
 ## Instructions
 
